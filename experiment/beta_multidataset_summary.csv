@@ -1,0 +1,5 @@
+dataset,accuracy_range_pp,cycles_spread_pct,seeds
+breast_cancer,0.5847953216374213,6.394726492810381,3
+digits,0.0,39.097098545172415,3
+magic,0.0,39.053563520922076,3
+spambase,0.0,18.925767433230117,3

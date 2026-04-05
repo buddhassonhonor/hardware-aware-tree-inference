@@ -1,0 +1,2 @@
+dataset,seed,sim_cost,loose_cycles_median,loose_cycles_iqr,loose_cycles_std,strict_cycles_median,strict_cycles_iqr,strict_cycles_std,strict_ghz_est_median,iqr_reduction_pct,std_reduction_pct,loose_runs,strict_runs,affinity_mask
+breast_cancer,0,1291.0,3.91939,0.4257249999999999,0.43328992122288457,4.8932,4.48423,2.9824192728806596,3.09102,-953.3161078160787,-588.3195585217643,3,5,1

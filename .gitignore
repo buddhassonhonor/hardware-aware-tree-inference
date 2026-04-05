@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.exe
+*.obj
+*.dll
+*.lib
+*.pdb
+*.ilk
